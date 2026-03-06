@@ -1,5 +1,5 @@
 {
-  "name": "repokit",
+  "name": "@nullarclabs/repokit",
   "version": "1.0.0",
   "description": "CLI tool that instantly generates professional repository files tailored to your actual codebase",
   "type": "module",
