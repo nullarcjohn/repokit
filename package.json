@@ -1,13 +1,22 @@
 {
   "name": "repokit",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "description": "CLI tool that instantly generates professional repository files tailored to your actual codebase",
+  "type": "module",
+  "bin": {
+    "repokit": "bin/repokit.mjs"
   },
-  "keywords": [],
+  "scripts": {
+    "test": "node --test test/detect.test.mjs"
+  },
+  "keywords": ["cli", "repository", "scaffold", "gitignore", "license", "readme"],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "inquirer": "^9.2.0"
+  }
 }
